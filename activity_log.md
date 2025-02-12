@@ -4,3 +4,4 @@
 - `2025-02-05 14:01:49 +0530` — improve error messages
 - `2025-02-09 10:01:24 +0530` — misc updates
 - `2025-02-09 10:29:53 +0530` — adjust lcoe discount rate inputs
+- `2025-02-12 19:19:10 +0530` — refine debt schedule check
