@@ -8,3 +8,4 @@
 - `2025-02-12 20:27:23 +0530` — update notes
 - `2025-02-13 13:53:27 +0530` — refine debt schedule check
 - `2025-02-13 18:03:39 +0530` — fix edge case
+- `2025-02-14 15:27:42 +0530` — fix off-by-one bug
