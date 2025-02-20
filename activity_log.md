@@ -10,3 +10,4 @@
 - `2025-02-13 18:03:39 +0530` — fix edge case
 - `2025-02-14 15:27:42 +0530` — fix off-by-one bug
 - `2025-02-20 11:47:44 +0530` — fix edge case
+- `2025-02-20 12:52:26 +0530` — tighten validation checks
