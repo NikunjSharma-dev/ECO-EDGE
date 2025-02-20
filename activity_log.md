@@ -12,3 +12,4 @@
 - `2025-02-20 11:47:44 +0530` — fix edge case
 - `2025-02-20 12:52:26 +0530` — tighten validation checks
 - `2025-02-20 13:05:27 +0530` — polish documentation notes
+- `2025-02-20 14:35:50 +0530` — refine debt schedule check
