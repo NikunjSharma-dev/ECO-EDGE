@@ -15,3 +15,4 @@
 - `2025-02-20 14:35:50 +0530` — refine debt schedule check
 - `2025-02-20 15:30:28 +0530` — refactor helper logic
 - `2025-02-20 16:17:34 +0530` — fix edge case
+- `2025-02-20 17:45:01 +0530` — polish documentation notes
