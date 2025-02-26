@@ -22,3 +22,4 @@
 - `2025-02-20 21:42:18 +0530` — clean up formatting
 - `2025-02-26 13:46:53 +0530` — adjust lcoe discount rate inputs
 - `2025-02-26 14:56:34 +0530` — refine debt schedule check
+- `2025-02-26 16:17:02 +0530` — update todo checklist
