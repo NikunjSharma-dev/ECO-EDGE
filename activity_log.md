@@ -20,3 +20,4 @@
 - `2025-02-20 19:21:27 +0530` — refine debt schedule check
 - `2025-02-20 20:47:50 +0530` — update asset yield notes
 - `2025-02-20 21:42:18 +0530` — clean up formatting
+- `2025-02-26 13:46:53 +0530` — adjust lcoe discount rate inputs
