@@ -36,3 +36,4 @@
 - `2025-03-14 18:36:39 +0530` — simplify config handling
 - `2025-03-14 18:43:56 +0530` — improve error messages
 - `2025-03-14 18:58:46 +0530` — refine debt schedule check
+- `2025-03-14 19:34:16 +0530` — add benchmark notes
