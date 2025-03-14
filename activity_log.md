@@ -33,3 +33,4 @@
 - `2025-03-14 16:47:07 +0530` — clean up formatting
 - `2025-03-14 16:59:03 +0530` — simplify config handling
 - `2025-03-14 17:38:00 +0530` — adjust logging output
+- `2025-03-14 18:36:39 +0530` — simplify config handling
