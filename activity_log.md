@@ -39,3 +39,4 @@
 - `2025-03-14 19:34:16 +0530` — add benchmark notes
 - `2025-03-14 20:52:15 +0530` — improve error messages
 - `2025-03-28 11:35:37 +0530` — clean up formatting
+- `2025-03-28 12:25:50 +0530` — tighten validation checks
