@@ -42,3 +42,4 @@
 - `2025-03-28 12:25:50 +0530` — tighten validation checks
 - `2025-04-06 12:00:11 +0530` — improve error messages
 - `2025-04-06 13:20:43 +0530` — simplify config handling
+- `2025-04-06 14:30:05 +0530` — fix edge case
