@@ -47,3 +47,4 @@
 - `2025-04-06 16:55:24 +0530` — misc updates
 - `2025-04-06 17:33:18 +0530` — clean up formatting
 - `2025-04-06 18:18:02 +0530` — adjust lcoe discount rate inputs
+- `2025-04-06 19:29:30 +0530` — reorganize module structure
