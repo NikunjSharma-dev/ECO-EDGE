@@ -1,46 +1,54 @@
-# EcoEdge Consulting Challenge: Orient Green Power Ltd. (OGPL)
+# ECO-EDGE 🍃⚡
 
-## Overview
-This repository contains the strategic analysis and financial modeling developed for the **EcoEdge Consulting Challenge (Kriti 25)**. The problem statement required analyzing a failing, publicly listed green energy firm in India, diagnosing its root causes for underperformance, contrasting it with industry peers, and providing cost-efficient, sustainable remedial measures. 
+> **Strategic Turnaround & ESG Financial Modeling: Orient Green Power Ltd. (OGPL)** — Management Consulting Deck & Valuation Model for the EcoEdge Consulting Challenge (Kriti 25).
 
-We chose **Orient Green Power Ltd. (OGPL)**, a renewable energy firm currently facing significant operational and financial headwinds, to design an actionable turnaround strategy and financial model.
+[![Consulting](https://img.shields.io/badge/Consulting-McKinsey%203--Horizon-blue.svg)](EcoEdge%20Consulting%20Challenge%20%282%29%20%281%29.pdf)
+[![Financial Model](https://img.shields.io/badge/Excel-DCF%20%26%20WACC%20Model-green.svg)](Eco_Edge_final%20%282%29.xlsx)
+[![Domain](https://img.shields.io/badge/Domain-ESG%20%26%20Renewables-gold.svg)](#strategic-recommendations)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Repository Contents
-* **`EcoEdge Consulting Challenge (2) (1).pdf`**: The comprehensive presentation detailing the problem statement, root cause analysis, competitor benchmarking (Suzlon, Adani Green, SJVN), strategic solutions, and the 3-horizon implementation roadmap.
-* **`Eco_Edge_final (2).xlsx`**: The underlying financial model and DCF valuation. Contains detailed calculations for Cost Analysis, Free Cash Flow (FCF), WACC, Terminal Value, Discounting, and Equity Value.
+---
 
-## Key Findings & Root Cause Analysis
-Despite a strong Operating Profit Margin (OPM) of 65% and significant debt reduction (from ₹1,352 Cr in Mar 2020 to ₹602 Cr in Sept 2024), OGPL faces severe constraints:
-* **Stagnant Sales & Seasonality:** Negative 5-year sales growth (-3.47%) and over-reliance on monsoon winds for profitability.
-* **High Valuations:** Trading at a P/E of 69.5 with a low interest coverage ratio (1.35).
-* **Operational Inefficiencies:** 40% outdated windmills, lack of Battery Energy Storage Systems (BESS), and heavy transmission losses in Tamil Nadu (15-20%).
-* **Debtor Days:** High debtor days (109.5) due to delayed payments from government DISCOMs.
+## 🎯 Candidate Showcase & Consulting Engineering Highlights
 
-## Strategic Solutions
-To facilitate a turnaround and achieve sustainable growth, we proposed the following actionable measures:
+This repository contains an end-to-end strategic turnaround diagnosis, operational peer benchmarking, corporate financial model, and multi-horizon implementation roadmap developed for a publicly listed Indian renewable energy firm:
 
-### 1. Shift from DISCOMs to Corporate PPAs
-Transitioning from government DISCOMs to Corporate Power Purchase Agreements (PPAs) with private buyers (e.g., IT, FMCG, Data Centers) to stabilize revenue, reduce regulatory risks, and eliminate payment delays.
+- **Root Cause & Peer Benchmarking:** Diagnoses operational headwinds (stagnant 5-year sales growth at -3.47%, 109.5 high DISCOM debtor days, 15-20% transmission losses) against market peers (Suzlon, Adani Green, SJVN).
+- **Integrated DCF & WACC Financial Model:** Calculates Unlevered Free Cash Flow (UFCF) projections, WACC (10.67%), and Terminal Value discounting to establish Enterprise Value (₹740.36 Cr) and Target Equity Value.
+- **Strategic Clean Tech Remediation:** Formulates 4 strategic pivots: Corporate PPAs over DISCOMs, Rajasthan Hybrid Solar-Wind expansion, Battery Energy Storage Systems (BESS), and asset divestment.
 
-### 2. Rajasthan Hybrid Model (Solar + Wind)
-Expanding into Rajasthan to establish a cost-effective hybrid energy facility. This balances daytime solar and nighttime wind generation, mitigating seasonal reliance. This move leverages Rajasthan's capital subsidies (13-28%), tax exemptions, and 75% SGST reimbursements.
+---
 
-### 3. Next-Gen Storage Solutions
-Implementing Battery Energy Storage Systems (BESS) and Pumped Hydro Storage (PHS) to store energy during low demand and sell during peak hours, unlocking an estimated ₹124.75 Crores in untapped profit potential.
+## 🏛️ Strategic Framework & 3-Horizon Roadmap
 
-### 4. Financial Optimization & Asset Restructuring
-Selling underperforming assets in Tamil Nadu (e.g., Gamma Green Power) to pay down debt and reallocate capital. Leveraging funding from strategic partner Shriram Finance for expansion.
+```
+Horizon 1: Rebirth (2025-2026)          Horizon 2: Scale (2026-2028)           Horizon 3: Global (2028-2030)
+┌────────────────────────────────┐      ┌────────────────────────────────┐      ┌────────────────────────────────┐
+│ · Debt payoff & asset sale     │      │ · Scale wind capacity to 1 GW  │      │ · Expand into high-growth      │
+│ · Establish IEX energy trading │ ───► │ · Integrate 100 MW Solar       │ ───► │   African markets (Zambia)     │
+│ · Initiate 150 MW Corporate    │      │ · Deploy BESS/PHS Storage      │      │ · AI Predictive Maintenance    │
+│   PPAs                         │      │ · Rajasthan Hybrid Model       │      │ · Total Capacity 1 GW Target   │
+└────────────────────────────────┘      └────────────────────────────────┘      └────────────────────────────────┘
+```
 
-## Implementation Roadmap (McKinsey 3-Horizon Model)
-* **Horizon I: Rebirth (2025-2026):** Focus on debt payoff, asset sales, establishing energy trading (IEX/PXIL), and initiating 100-150 MW in corporate PPAs.
-* **Horizon II: Break-Even (2026-2028):** Scale wind capacity to 1 GW, integrate 100 MW solar, set up the Rajasthan hybrid model, and deploy BESS/PHS storage.
-* **Horizon III: Growth (2028-2030):** Global expansion into high-growth African markets (Ethiopia, Zambia, Nigeria), AI-driven predictive maintenance, and reaching a total capacity of 1 GW (solar + wind).
+---
 
-## Financial Modeling Highlights
-The attached Excel model (`Eco_Edge_final (2).xlsx`) substantiates the strategy with empirical projections:
-* **Cost Analysis:** Capex breakdowns for the Rajasthan shift (Solar PV panels, turbines, land acquisition).
-* **DCF Valuation:** Calculates Unlevered Free Cash Flow (UFCF) from 2019-2023 base data and projected increments.
-* **WACC & Terminal Value:** Derives a WACC of 10.67% utilizing a 7.36% 10-year treasury yield and 25% tax rate to calculate the Enterprise Value (₹740.36 Cr) and implied Equity Value.
+## 📊 Financial Model & Presentation Artifacts
 
-## Disclaimer
-This project was created for the EcoEdge Consulting Challenge. The data, financial projections, and strategic recommendations are based on historical analysis and publicly available information for educational and case-study purposes only.
+- 📑 **`EcoEdge Consulting Challenge (2) (1).pdf`**: Executive presentation deck covering market diagnosis, competitor benchmarking, financial modeling outputs, and risk mitigation strategies.
+- 📈 **`Eco_Edge_final (2).xlsx`**: Financial model workbook containing historical P&L analysis, Capex estimates, WACC discounting, and DCF valuation schedules.
+
+---
+
+## 💡 Strategic Recommendations
+
+1. **Shift to Corporate PPAs:** Transition from government DISCOMs to private Corporate Power Purchase Agreements (IT, FMCG, Data Centers) to stabilize revenue and mitigate payment delay risks.
+2. **Rajasthan Hybrid Solar-Wind Expansion:** Establish a hybrid energy facility in Rajasthan leveraging daytime solar and nighttime wind to eliminate seasonal earnings volatility.
+3. **Next-Gen Storage Solutions:** Integrate Battery Energy Storage Systems (BESS) and Pumped Hydro Storage (PHS) to capture peak-hour power pricing on power exchanges (IEX/PXIL).
+4. **Asset Restructuring:** Divest underperforming units (e.g. Gamma Green Power) to retire expensive debt and reallocate capital into high-yield hybrid assets.
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. See [LICENSE](LICENSE) for details.
